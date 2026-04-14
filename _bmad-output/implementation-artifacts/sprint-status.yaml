@@ -1,0 +1,41 @@
+# generated: 2026-04-14
+# last_updated: 2026-04-14
+# project: bmad-auth-frontend
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: {project-root}/_bmad-output/implementation-artifacts
+
+generated: 2026-04-14
+last_updated: 2026-04-14
+project: bmad-auth-frontend
+project_key: NOKEY
+tracking_system: file-system
+story_location: "{project-root}/_bmad-output/implementation-artifacts"
+
+development_status:
+  epic-1: in-progress
+  1-2-configure-api-base-url-and-environment: ready-for-dev
+  1-3-implement-login-flow-and-demo-ui: backlog
+  1-4-implement-register-and-logout-flows: backlog
+  1-5-documentation-quick-start-and-examples: backlog
+  1-1-project-scaffold-and-client-install: review
+  epic-1-retrospective: optional
+
+  epic-2: backlog
+  2-1-refresh-token-flow-implementation: backlog
+  2-2-interceptor-queueing-and-401-retry-behavior: backlog
+  2-3-jwt-decoding-fallback-and-user-extraction: backlog
+  2-4-e2e-tests-for-refresh-race-and-failure-scenarios: backlog
+  epic-2-retrospective: optional
+
+  epic-3: backlog
+  3-1-security-guidance-and-storage-strategy-docs: backlog
+  3-2-client-side-mitigations-and-csp-recommendations: backlog
+  3-3-optional-auth-me-server-example: backlog
+  epic-3-retrospective: optional
+
+  epic-4: backlog
+  4-1-e2e-test-harness-and-staging-setup: backlog
+  4-2-ci-jobs-for-e2e-and-dependency-scans: backlog
+  4-3-telemetry-hooks-for-refresh-success-metrics: backlog
+  epic-4-retrospective: optional
