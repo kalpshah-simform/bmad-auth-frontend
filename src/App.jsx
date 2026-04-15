@@ -6,14 +6,10 @@ import Home from "./pages/Home";
 
 export default function App() {
   return (
-    <div>
-      <nav style={{ padding: 10 }}>
-        <Link to="/" style={{ marginRight: 10 }}>
-          Home
-        </Link>
-        <Link to="/login" style={{ marginRight: 10 }}>
-          Login
-        </Link>
+    <div className="app-container">
+      <nav className="site-nav">
+        <Link to="/">Home</Link>
+        <Link to="/login">Login</Link>
         <Link to="/register">Register</Link>
       </nav>
       <Routes>
